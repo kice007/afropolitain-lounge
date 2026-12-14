@@ -1,0 +1,53 @@
+@import "tailwindcss";
+@import "@fontsource/anton";
+@import "@fontsource/caveat/400.css";
+@import "@fontsource/caveat/600.css";
+@import "@fontsource-variable/inter";
+@import "lenis/dist/lenis.css";
+
+@theme {
+  --color-creme: #FAF5EC;
+  --color-creme-fonce: #F1E8D7;
+  --color-sable: #E8DDCA;
+  --color-or-doux: #E5C38B;
+  --color-or: #C9932A;
+  --color-orange: #D6631A;
+  --color-orange-fonce: #B9520F;
+  --color-brun: #1B1109;
+  --color-encre: #161007;
+  --color-gris: #777369;
+  --color-texte: #3A3128;
+  --color-ligne: #D9CDB8;
+  --font-display: "Anton", Impact, sans-serif;
+  --font-script: "Caveat", cursive;
+  --font-body: "Inter Variable", system-ui, sans-serif;
+  /* 1 unité Tailwind = 1 px de la maquette 1440 */
+  --spacing: var(--u);
+}
+
+:root { --u: calc(100vw / 1440); }
+
+/* tailles de texte et interlignes en px maquette */
+@utility fs-* { font-size: calc(var(--u) * --value(number)); }
+@utility lh-* { line-height: calc(var(--u) * --value(number)); }
+
+@layer base {
+  html { background: var(--color-creme); }
+  body {
+    font-family: var(--font-body);
+    color: var(--color-encre);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: clip;
+  }
+  ::selection { background: var(--color-or-doux); color: var(--color-encre); }
+  img { user-select: none; -webkit-user-drag: none; }
+}
+
+/* Bandeau : défilement continu, deux moitiés identiques */
+@keyframes marquee { to { transform: translateX(-50%); } }
+.marquee { animation: marquee 42s linear infinite; }
+.bandeau:hover .marquee { animation-play-state: paused; }
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee { animation: none; }
+}
