@@ -509,9 +509,9 @@ function Citation() {
       </p>
       <div className="-mt-8 flex flex-col items-end">
         <Script delay={0.4} className="fs-30 text-or-doux">
-          Koffi Houman
+          Le fondateur
         </Script>
-        <span className="fs-12 text-gris">Fondateur, Afropolitain Lounge</span>
+        <span className="fs-12 text-gris">Afropolitain Lounge</span>
       </div>
       <Photo src="/img/photo-3.jpg" alt="Le salon lounge" parallax={10} className="h-280 w-full" />
       <motion.div initial="hidden" whileInView="show" viewport={VIEW} variants={{ show: { transition: { staggerChildren: 0.12 } } }} className="grid grid-cols-3 gap-8">

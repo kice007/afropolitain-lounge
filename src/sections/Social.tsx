@@ -35,10 +35,10 @@ export function Citation() {
         </p>
         <div className="flex flex-col items-end">
           <Script delay={0.5} className="fs-32 text-or-doux">
-            Koffi Houman
+            Le fondateur
           </Script>
           <Reveal delay={0.9} y={8} className="fs-12 text-gris">
-            Fondateur, Afropolitain Lounge
+            Afropolitain Lounge
           </Reveal>
         </div>
       </div>
